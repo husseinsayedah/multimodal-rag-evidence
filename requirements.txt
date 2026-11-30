@@ -1,0 +1,8 @@
+# Day 1 (setup, pages, questions)
+pymupdf>=1.24
+pandas
+pillow
+
+# Added later in the week:
+# day 2 (text baseline): an embedding model + an LLM client
+# day 3+ (multimodal): torch, transformers, colpali-engine
