@@ -42,7 +42,16 @@ In the corpus used here, **…% of pages are "text-poor"** (under 200 extractabl
 1. **Text baseline:** extract text per page → chunk → embed → retrieve → LLM answers.
 2. **Multimodal pipeline:** render each page as an image → retrieve pages with a ColPali-family model → a vision-language model answers from the page images and returns an **evidence box** on the page.
 3. **Same questions, same metrics** for both.
+## Tech stack
 
+| Tool | Role |
+|---|---|
+| PyMuPDF | Renders PDF pages to images, extracts page text, and locates text on the page (for evidence boxes) |
+| ColPali-family model | Retrieves pages directly from their images (day 3) |
+| Vision-language model | Answers from page images and returns an evidence box (days 4–5) |
+| pandas | Question set and results tables |
+
+*Note: PyMuPDF is used under its open-source AGPL license.*
 ## Data
 
 Public documents from bnpparibascardif.com (download links in `notebooks/01_setup_and_pages.ipynb`). PDFs and page images are not stored in this repo.
