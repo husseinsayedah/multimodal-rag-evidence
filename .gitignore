@@ -1,0 +1,11 @@
+# Documents and generated files stay out of the repo
+mm-rag-data/
+pdfs/
+pages/
+*.pdf
+pages.jsonl
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.env
