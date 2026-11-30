@@ -1,5 +1,8 @@
 # Multimodal RAG with visual evidence: a 1-week prototype
 
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/husseinsayedah/multimodal-rag-evidence/blob/main/notebooks/01_setup_and_pages.ipynb)
+
 **Question:** on financial and insurance documents full of tables and charts, does retrieving and reading *page images* beat classic *text* RAG, and can the model show *where* its answer comes from?
 
 > 1-week prototype, inspired by the internship topic "Multimodal RAG with Verifiable Visual Evidence Grounding" (BNP Paribas Cardif). Built on public documents only.
